@@ -1,0 +1,12 @@
+{
+  "domain": "tesy",
+  "name": "TESY Convector",
+  "version": "0.1.0",
+  "documentation": "https://github.com/kn-bluteh-com/ha-tesy",
+  "issue_tracker": "https://github.com/kn-bluteh-com/ha-tesy/issues",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["network"],
+  "requirements": ["getmac==0.9.5", "paho-mqtt>=2.0"],
+  "iot_class": "local_polling"
+}

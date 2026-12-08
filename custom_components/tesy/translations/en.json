@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TESY convector",
+        "menu_options": {
+          "search": "Search the local network",
+          "manual": "Enter an IP address",
+          "cloud": "Add the TESY cloud account (room temperature)"
+        }
+      },
+      "pick": {
+        "title": "Heater found",
+        "data": {
+          "host": "Heater",
+          "name": "Name (optional)"
+        }
+      },
+      "manual": {
+        "title": "IP address",
+        "data": {
+          "host": "IP address",
+          "name": "Name (optional)"
+        }
+      },
+      "cloud": {
+        "title": "TESY cloud",
+        "description": "Optional. Reads the room temperature that the heaters publish to the TESY cloud. Control stays local. The password is not stored.",
+        "data": {
+          "email": "E-mail",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "data": {
+          "email": "E-mail",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "none_found": "No new heaters found. Enter the IP address.",
+      "bad_address": "Enter an IPv4 address.",
+      "not_tesy": "This address is not a TESY heater.",
+      "invalid_auth": "Wrong e-mail or password.",
+      "cannot_connect_cloud": "The TESY cloud is not reachable."
+    },
+    "abort": {
+      "already_configured": "This heater is already added.",
+      "cannot_connect": "The heater did not answer.",
+      "reauth_successful": "OK"
+    }
+  }
+}
